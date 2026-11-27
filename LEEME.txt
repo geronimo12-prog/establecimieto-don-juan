@@ -21,3 +21,5 @@ destete: https://www.agritotal.com/files/image/2/2587/50d0c6255ac4b_907_510%21.j
 engorde: https://airedecampoargentina.com.ar/uploads/noticias/5/2025/04/20250421124936_engorde-a-corral-bovinos.jpg
 
 V4.3: subir también netlify/functions/weather.mjs y netlify.toml. En Netlify revisar Functions > weather; probar /.netlify/functions/weather en el dominio. Pronóstico MET Norway, no requiere Firebase ni API key. Los datos previos de novillitos se contabilizan como novillos sin borrar el historial; toros se conservan si hay antecedentes. El acceso de un segundo usuario exige agregar su UID a la lista de firestore.rules y publicar en la consola (no basta subir ese archivo a GitHub). Exportar respaldo antes de actualizar y verificar la nube con ambas cuentas. No cargar datos reales hasta comprobar sincronización.
+
+V4.3.1: Toros siempre visibles; Vaquillas reemplaza Vaquillonas conservando datos. Actualizar ambos dispositivos antes de registrar datos. No modificar las reglas de Firebase ya publicadas.
