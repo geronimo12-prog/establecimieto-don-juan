@@ -6,3 +6,16 @@ La ruta compartida conserva el documento existente del propietario. Las reglas p
 Los cambios simultáneos se detectan por versión del documento. No hay fusión automática: exportar respaldo local y recuperar nube desde Informes antes de reconciliar manualmente. Las fotos siguen locales. Límite del documento: 800000 bytes en el cliente. No es una base de datos ilimitada.
 La navegación se eleva para evitar el distintivo Netlify. No se elimina el distintivo. Probar en iPhone. Si se ve V4 anterior, cerrar y volver a abrir con conexión; revisar el último deploy.
 Pruebas: comprobar inicio de sesión, guardar dato ficticio, confirmar en Firestore, recargar y abrir desde otro dispositivo con la misma cuenta. No cargar datos definitivos hasta verificar.
+
+V4.2 — Subir todos los archivos y carpetas al mismo repositorio (images y netlify/functions incluidos). Netlify usa netlify.toml. No cambiar las reglas actuales para el usuario existente. Exportar respaldo antes de actualizar. La cuenta del tío necesita su UID autorizado en Firestore, ruta fija donjuan/UID del propietario. No compartir contraseñas.
+Migración: Destete pasa a Corral Destete si no existe otro sector con ese nombre; se preservan referencias de eventos y se agregan Engorde y Potrero Monte. Si ambos nombres ya existían, se conservan separados. Fotos de referencia externas (no son del establecimiento). Requieren internet y disponibilidad del servidor de origen. Consultar permisos de uso antes de publicación definitiva. Pronóstico mediante función Netlify y MET Norway (CC BY 4.0), coordenadas de localidad, no del lote. Revisar condiciones https://api.met.no/doc/TermsOfService antes de utilizar. No se muestra probabilidad de lluvia cuando no está disponible. No se descuentan raciones automáticamente por paso del tiempo: registrar cada entrega. El peso de un balde debe medirse. Pruebas de despliegue y Firebase pendientes.
+
+V4.2.1: solamente corrección visual, sin cambios en Firebase ni inventario. Fuentes de imágenes:
+bajo: https://static2.aastatic.com.ar/files/variants/1200/e1c0250bfff64039a6b5fabc9c1e65ae.jpg
+monte: https://www.ellitoral.com/images/2024/11/12/3-00OarbQ_630x420__2.jpg
+potrero-monte: https://formosaestancias.com/media/fortinyunca/2026/WhatsApp%20Image%202026-01-12%20at%2005.29.43.jpeg
+avena: https://cdn1.eldia.com/122025/1765909603594.jpg?cw=630
+alfalfa: https://tn.com.ar/resizer/v2/el-cultivo-representa-mas-del-58-del-total-de-las-especies-forrajeras-de-la-region-pampeana-foto-inta-TZTEHUCQ5BGIBDPUDEWWBOXL7Q.jpg?auth=b0125110b95f7766f78c9874756177634eb88513bec05bfc93cff72840936c85&width=1023
+rollos: https://www.revistachacra.com.ar/files/image/27/27137/5be095a0c4202_1200_675%21.jpg?d=1771877810&s=c682f4f578253eef1115be60fb25cde5
+destete: https://www.agritotal.com/files/image/2/2587/50d0c6255ac4b_907_510%21.jpg?d=1755271420&s=6e1c999148f8b71edfff1213624a207c
+engorde: https://airedecampoargentina.com.ar/uploads/noticias/5/2025/04/20250421124936_engorde-a-corral-bovinos.jpg
