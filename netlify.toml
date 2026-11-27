@@ -1,3 +1,6 @@
 [build]
   publish = "."
   functions = "netlify/functions"
+
+[functions."push-daily"]
+  schedule = "0 11 * * *"

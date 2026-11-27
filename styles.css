@@ -8,3 +8,4 @@ header{padding-top:calc(24px + env(safe-area-inset-top,0px))}nav{bottom:calc(58p
 .field-image{height:auto;aspect-ratio:16/9;object-fit:cover;max-height:220px;background:#e6ebdf}@media(max-width:600px){.field-image{height:auto;max-height:160px}}
 
 .delete-field{background:#a33e36;color:white;}
+#sat44{height:clamp(320px,55vh,620px);background:#e2e8df;border:1px solid #d5dbd0;border-radius:16px;overflow:hidden;z-index:1}#sat44 img{max-width:none}#sat44 svg{max-width:none}#sat44 .leaflet-control button{padding:0}.editrow{margin-top:8px}.editrow button{font-size:13px;max-width:210px}.leaflet-tooltip{font-weight:700}.notice#offline44{margin-bottom:8px}
