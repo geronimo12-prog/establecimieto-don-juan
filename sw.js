@@ -1,4 +1,4 @@
-const CACHE='don-juan-v440';const ASSETS=['./','index.html','manifest.json','icon.svg','app.js?v=440','cloud.js?v=440','styles.css?v=440','v44.js?v=440'];
+const CACHE='don-juan-v441';const ASSETS=['./','index.html','manifest.json','icon.svg','app.js?v=441','cloud.js?v=441','styles.css?v=441','v44.js?v=441'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('don-juan-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{let u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==self.location.origin||u.pathname.includes('/.netlify/'))return;if(e.request.mode==='navigate'){e.respondWith(fetch(e.request).catch(async()=>await caches.match('index.html')||Response.error()));return}if(ASSETS.some(a=>new URL(a,self.registration.scope).href===u.href))e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)));});
